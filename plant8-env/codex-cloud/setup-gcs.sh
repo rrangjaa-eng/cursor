@@ -34,8 +34,13 @@ gcloud storage buckets update "gs://$B" --lifecycle-file=/tmp/codex-lifecycle.js
 
 gcloud iam service-accounts describe "$EMAIL" >/dev/null 2>&1 || \
   gcloud iam service-accounts create "$SA" --display-name="Claude cloud Codex login store"
-gcloud storage buckets add-iam-policy-binding "gs://$B" \
-  --member="serviceAccount:$EMAIL" --role=roles/storage.objectUser >/dev/null
+# a new service account takes up to a minute to become visible to other services
+for i in $(seq 1 12); do
+  gcloud storage buckets add-iam-policy-binding "gs://$B" \
+    --member="serviceAccount:$EMAIL" --role=roles/storage.objectUser >/dev/null 2>&1 && break
+  [ "$i" = 12 ] && { echo "Could not give $EMAIL access to gs://$B" >&2; exit 1; }
+  echo "waiting for the new service account to appear ($i/12)"; sleep 10
+done
 
 K="$HOME/codex-store-key.json"
 if ! gcloud iam service-accounts keys create "$K" --iam-account="$EMAIL"; then
