@@ -41,6 +41,7 @@
 | 스킬 8개의 원본 | `skills/` |
 | 지침 문서 | `plant8-env/CLAUDE.md` (실제로 쓰이는 글은 plant8 환경 설정 안에 들어 있다) |
 | 가져온 스킬의 출처와 라이선스 | `skills/THIRD_PARTY.md` |
+| 클라우드 세션 공용 Codex 로그인 도구 | `plant8-env/codex-cloud/` (설명은 그 폴더의 README.md) |
 
 ## 적용되는 방식
 
