@@ -1,0 +1,1160 @@
+{
+  "format": 1,
+  "note": "Instruction snapshots, not plugin binaries or account connections. Exported from skills APIs available in this session.",
+  "skills": [
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://Plugin_cc74d5a8c0788191b398192cd761b251/eli5",
+      "name": "eli5:eli5",
+      "description": "Explain a topic like I'm a 5 year old. Use when the user invokes eli5 with a topic or asks for a dead-simple picture explainer of how something works.",
+      "main_resource": "skill://Plugin_cc74d5a8c0788191b398192cd761b251/eli5/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/audit",
+      "name": "product-design:audit",
+      "description": "Audit or critique a product flow, journey, workflow, funnel, onboarding path, checkout path, settings path, screen, or multi-step product experience by capturing screenshots first, then reporting UX, design, and accessibility findings from that evidence. Default to an inline report; use a canvas for a visual walkthrough when requested or clearly implied by the ongoing task. Use when the user asks to audit, review, critique, inspect, assess, analyze, evaluate, or give feedback on a product experience.",
+      "main_resource": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/audit/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/ideate",
+      "name": "product-design:ideate",
+      "description": "Generate image-based alternatives, remixes, or new design directions from a Product Design brief. Use when the user asks for design variants, visual exploration, remixes, or image-generated approaches from provided context.",
+      "main_resource": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/ideate/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/image-to-code",
+      "name": "product-design:image-to-code",
+      "description": "Implement a selected image, screenshot, mockup, or Image Gen reference as a faithful, responsive frontend.",
+      "main_resource": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/image-to-code/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/index",
+      "name": "product-design:index",
+      "description": "Use when Product Design is explicitly invoked, or when the user's main goal is to explore a design, research UX, audit or critique a flow, faithfully clone a visual source, check a built design, or share a prototype. Do not use Product Design for ordinary implementation unless the user explicitly asks for it.",
+      "main_resource": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/index/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/url-to-code",
+      "name": "product-design:url-to-code",
+      "description": "Clone a live URL as a runnable frontend-only local app.",
+      "main_resource": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/url-to-code/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugin_connector_1p_c5b7d5df5d7081918f2c4be5a633ed5d/cloud-desktop",
+      "name": "cloud-environment:cloud-desktop",
+      "description": "Open an app in shared Chrome, test a user flow, inspect a Linux window, capture the screen, or hand control to the user. Diagnose missing Cloud desktop tools and Browser Use errors.",
+      "main_resource": "skill://plugin_connector_1p_c5b7d5df5d7081918f2c4be5a633ed5d/cloud-desktop/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugin_connector_1p_c5b7d5df5d7081918f2c4be5a633ed5d/cloud-environment-runtime",
+      "name": "cloud-environment:cloud-environment-runtime",
+      "description": "Use when making repository changes or when a task needs guidance on denied GitHub pushes, workspace files, tools, setup, SSH, network access, or service previews on a managed Codex Cloud computer.",
+      "main_resource": "skill://plugin_connector_1p_c5b7d5df5d7081918f2c4be5a633ed5d/cloud-environment-runtime/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugin_connector_1p_ed5feb9070a08191b08c81c47947bc16/setup",
+      "name": "cloud-environment-onboarding:setup",
+      "description": "Set up, test, and troubleshoot the repositories during Codex cloud environment onboarding, and save reusable setup instructions and configuration for user review when needed.",
+      "main_resource": "skill://plugin_connector_1p_ed5feb9070a08191b08c81c47947bc16/setup/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/autoplan",
+      "name": "gstack-workflows:autoplan",
+      "description": "Run coordinated product, design, engineering, and developer-experience plan reviews.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/autoplan/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/benchmark",
+      "name": "gstack-workflows:benchmark",
+      "description": "Measure performance and compare against a known baseline using available execution or browser tools.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/benchmark/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/benchmark-models",
+      "name": "gstack-workflows:benchmark-models",
+      "description": "Compare model performance on the same bounded workflow with explicit scoring criteria.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/benchmark-models/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/browse",
+      "name": "gstack-workflows:browse",
+      "description": "Drive the native gstack browser when available; otherwise use host browser capabilities without pretending gstack is running.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/browse/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/canary",
+      "name": "gstack-workflows:canary",
+      "description": "Run post-deploy checks and surface regressions after a release.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/canary/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/codex",
+      "name": "gstack-workflows:codex",
+      "description": "Provide a second-opinion code or plan review using available Codex reasoning and workspace evidence.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/codex/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/context-restore",
+      "name": "gstack-workflows:context-restore",
+      "description": "Restore saved project context and verify it against the current repository state.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/context-restore/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/context-save",
+      "name": "gstack-workflows:context-save",
+      "description": "Save concise project context, decisions, git state, and remaining work into the workspace when writing is available.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/context-save/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/cso",
+      "name": "gstack-workflows:cso",
+      "description": "Perform an evidence-backed security review using OWASP and STRIDE-oriented checks.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/cso/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/design-consultation",
+      "name": "gstack-workflows:design-consultation",
+      "description": "Create or refine a design system and its implementation guidance.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/design-consultation/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/design-html",
+      "name": "gstack-workflows:design-html",
+      "description": "Create production-oriented HTML and CSS from an approved design direction.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/design-html/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/design-review",
+      "name": "gstack-workflows:design-review",
+      "description": "Audit an implemented interface against design quality, usability, and consistency criteria.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/design-review/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/design-shotgun",
+      "name": "gstack-workflows:design-shotgun",
+      "description": "Generate and compare several materially different design directions before selecting one.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/design-shotgun/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/devex-review",
+      "name": "gstack-workflows:devex-review",
+      "description": "Audit a real developer workflow and measure friction against the actual path.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/devex-review/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/diagram",
+      "name": "gstack-workflows:diagram",
+      "description": "Create a technical diagram from a textual description and return editable source when the host supports artifacts.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/diagram/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/document-generate",
+      "name": "gstack-workflows:document-generate",
+      "description": "Generate practical documentation from code and verified behavior.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/document-generate/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/document-release",
+      "name": "gstack-workflows:document-release",
+      "description": "Update release-facing documentation to match shipped behavior.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/document-release/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/gstack",
+      "name": "gstack-workflows:gstack",
+      "description": "Route software product, planning, review, QA, debugging, design, security, release, documentation, browser, iOS, and safety requests to the right gstack workflow.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/gstack/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/health",
+      "name": "gstack-workflows:health",
+      "description": "Assess codebase health using available type checks, linting, tests, dead-code signals, and repository evidence.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/health/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/investigate",
+      "name": "gstack-workflows:investigate",
+      "description": "Run systematic root-cause investigation before proposing a fix.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/investigate/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/ios-design-review",
+      "name": "gstack-workflows:ios-design-review",
+      "description": "Review an iOS interface against Apple platform conventions using real device evidence when available.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/ios-design-review/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/ios-qa",
+      "name": "gstack-workflows:ios-qa",
+      "description": "Run QA on a real iOS device only when a compatible local device bridge is available.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/ios-qa/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/landing-report",
+      "name": "gstack-workflows:landing-report",
+      "description": "Summarize delivery status and release queue state without modifying anything.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/landing-report/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/learn",
+      "name": "gstack-workflows:learn",
+      "description": "Capture, inspect, and maintain project learnings backed by observed evidence.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/learn/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/make-pdf",
+      "name": "gstack-workflows:make-pdf",
+      "description": "Turn markdown or structured content into a PDF using the host document or Python capabilities when available.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/make-pdf/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/office-hours",
+      "name": "gstack-workflows:office-hours",
+      "description": "Reframe a product idea before implementation begins.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/office-hours/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/plan-ceo-review",
+      "name": "gstack-workflows:plan-ceo-review",
+      "description": "Challenge a plan from product and company-value angles before implementation.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/plan-ceo-review/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/plan-design-review",
+      "name": "gstack-workflows:plan-design-review",
+      "description": "Review product and interface design dimensions before implementation.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/plan-design-review/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/plan-devex-review",
+      "name": "gstack-workflows:plan-devex-review",
+      "description": "Review developer experience, time to first success, friction, and persona paths.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/plan-devex-review/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/plan-eng-review",
+      "name": "gstack-workflows:plan-eng-review",
+      "description": "Review architecture, data flow, failure modes, edge cases, and test strategy before coding.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/plan-eng-review/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/plan-tune",
+      "name": "gstack-workflows:plan-tune",
+      "description": "Tune when the workflow should ask questions versus proceed with safe assumptions.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/plan-tune/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/qa",
+      "name": "gstack-workflows:qa",
+      "description": "Run end-to-end QA, fix authorized defects, and re-verify them when host tools permit.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/qa/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/qa-only",
+      "name": "gstack-workflows:qa-only",
+      "description": "Run end-to-end QA and report findings without changing code.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/qa-only/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/retro",
+      "name": "gstack-workflows:retro",
+      "description": "Produce a retrospective from repository evidence, delivery outcomes, and recorded learnings.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/retro/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/review",
+      "name": "gstack-workflows:review",
+      "description": "Review a change before landing and find defects that can pass CI but fail in production.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/review/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/scrape",
+      "name": "gstack-workflows:scrape",
+      "description": "Extract structured data from a web page using the safest available browser or web capability.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/scrape/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/setup-deploy",
+      "name": "gstack-workflows:setup-deploy",
+      "description": "Inspect a repository and establish deployment configuration guidance without inventing provider details.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/setup-deploy/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/skillify",
+      "name": "gstack-workflows:skillify",
+      "description": "Convert a proven repeatable workflow into a reusable Skill with clear triggers and checks.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/skillify/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/spec",
+      "name": "gstack-workflows:spec",
+      "description": "Turn vague intent into a precise executable specification with acceptance criteria.",
+      "main_resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/spec/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/brainstorming",
+      "name": "superpowers:brainstorming",
+      "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
+      "main_resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/brainstorming/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/diagnosing-superpowers",
+      "name": "superpowers:diagnosing-superpowers",
+      "description": "Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, \"it took too long\", \"why is it so expensive\", \"what is it doing\" — or wants to build a bug report for the superpowers maintainers, for the current session or a past one identified by id or path, on any harness.",
+      "main_resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/diagnosing-superpowers/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/dispatching-parallel-agents",
+      "name": "superpowers:dispatching-parallel-agents",
+      "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+      "main_resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/dispatching-parallel-agents/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/executing-plans",
+      "name": "superpowers:executing-plans",
+      "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
+      "main_resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/executing-plans/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/finishing-a-development-branch",
+      "name": "superpowers:finishing-a-development-branch",
+      "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
+      "main_resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/finishing-a-development-branch/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/receiving-code-review",
+      "name": "superpowers:receiving-code-review",
+      "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+      "main_resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/receiving-code-review/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/requesting-code-review",
+      "name": "superpowers:requesting-code-review",
+      "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+      "main_resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/requesting-code-review/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/subagent-driven-development",
+      "name": "superpowers:subagent-driven-development",
+      "description": "Use when executing implementation plans with independent tasks in the current session",
+      "main_resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/subagent-driven-development/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/systematic-debugging",
+      "name": "superpowers:systematic-debugging",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "main_resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/systematic-debugging/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/test-driven-development",
+      "name": "superpowers:test-driven-development",
+      "description": "Use when implementing any feature or bugfix, before writing implementation code",
+      "main_resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/test-driven-development/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/using-git-worktrees",
+      "name": "superpowers:using-git-worktrees",
+      "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
+      "main_resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/using-git-worktrees/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/using-superpowers",
+      "name": "superpowers:using-superpowers",
+      "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions",
+      "main_resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/using-superpowers/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/verification-before-completion",
+      "name": "superpowers:verification-before-completion",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "main_resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/verification-before-completion/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/writing-plans",
+      "name": "superpowers:writing-plans",
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "main_resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/writing-plans/SKILL.md"
+    },
+    {
+      "authority": {
+        "kind": "cloud"
+      },
+      "package": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/writing-skills",
+      "name": "superpowers:writing-skills",
+      "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+      "main_resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/writing-skills/SKILL.md"
+    }
+  ],
+  "files": [
+    {
+      "resource": "skill://Plugin_cc74d5a8c0788191b398192cd761b251/eli5/SKILL.md",
+      "local": "gpt/plugins/eli5/eli5/SKILL.md",
+      "skill": "eli5:eli5"
+    },
+    {
+      "resource": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/audit/SKILL.md",
+      "local": "gpt/plugins/product-design/audit/SKILL.md",
+      "skill": "product-design:audit"
+    },
+    {
+      "resource": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/ideate/SKILL.md",
+      "local": "gpt/plugins/product-design/ideate/SKILL.md",
+      "skill": "product-design:ideate"
+    },
+    {
+      "resource": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/image-to-code/SKILL.md",
+      "local": "gpt/plugins/product-design/image-to-code/SKILL.md",
+      "skill": "product-design:image-to-code"
+    },
+    {
+      "resource": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/index/SKILL.md",
+      "local": "gpt/plugins/product-design/index/SKILL.md",
+      "skill": "product-design:index"
+    },
+    {
+      "resource": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/url-to-code/SKILL.md",
+      "local": "gpt/plugins/product-design/url-to-code/SKILL.md",
+      "skill": "product-design:url-to-code"
+    },
+    {
+      "resource": "skill://plugin_connector_1p_c5b7d5df5d7081918f2c4be5a633ed5d/cloud-desktop/SKILL.md",
+      "local": "gpt/plugins/cloud-environment/cloud-desktop/SKILL.md",
+      "skill": "cloud-environment:cloud-desktop"
+    },
+    {
+      "resource": "skill://plugin_connector_1p_c5b7d5df5d7081918f2c4be5a633ed5d/cloud-environment-runtime/SKILL.md",
+      "local": "gpt/plugins/cloud-environment/cloud-environment-runtime/SKILL.md",
+      "skill": "cloud-environment:cloud-environment-runtime"
+    },
+    {
+      "resource": "skill://plugin_connector_1p_ed5feb9070a08191b08c81c47947bc16/setup/SKILL.md",
+      "local": "gpt/plugins/cloud-environment-onboarding/setup/SKILL.md",
+      "skill": "cloud-environment-onboarding:setup"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/autoplan/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/autoplan/SKILL.md",
+      "skill": "gstack-workflows:autoplan"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/benchmark/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/benchmark/SKILL.md",
+      "skill": "gstack-workflows:benchmark"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/benchmark-models/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/benchmark-models/SKILL.md",
+      "skill": "gstack-workflows:benchmark-models"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/browse/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/browse/SKILL.md",
+      "skill": "gstack-workflows:browse"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/canary/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/canary/SKILL.md",
+      "skill": "gstack-workflows:canary"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/codex/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/codex/SKILL.md",
+      "skill": "gstack-workflows:codex"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/context-restore/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/context-restore/SKILL.md",
+      "skill": "gstack-workflows:context-restore"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/context-save/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/context-save/SKILL.md",
+      "skill": "gstack-workflows:context-save"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/cso/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/cso/SKILL.md",
+      "skill": "gstack-workflows:cso"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/design-consultation/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/design-consultation/SKILL.md",
+      "skill": "gstack-workflows:design-consultation"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/design-html/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/design-html/SKILL.md",
+      "skill": "gstack-workflows:design-html"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/design-review/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/design-review/SKILL.md",
+      "skill": "gstack-workflows:design-review"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/design-shotgun/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/design-shotgun/SKILL.md",
+      "skill": "gstack-workflows:design-shotgun"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/devex-review/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/devex-review/SKILL.md",
+      "skill": "gstack-workflows:devex-review"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/diagram/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/diagram/SKILL.md",
+      "skill": "gstack-workflows:diagram"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/document-generate/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/document-generate/SKILL.md",
+      "skill": "gstack-workflows:document-generate"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/document-release/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/document-release/SKILL.md",
+      "skill": "gstack-workflows:document-release"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/gstack/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/gstack/SKILL.md",
+      "skill": "gstack-workflows:gstack"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/health/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/health/SKILL.md",
+      "skill": "gstack-workflows:health"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/investigate/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/investigate/SKILL.md",
+      "skill": "gstack-workflows:investigate"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/ios-design-review/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/ios-design-review/SKILL.md",
+      "skill": "gstack-workflows:ios-design-review"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/ios-qa/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/ios-qa/SKILL.md",
+      "skill": "gstack-workflows:ios-qa"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/landing-report/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/landing-report/SKILL.md",
+      "skill": "gstack-workflows:landing-report"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/learn/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/learn/SKILL.md",
+      "skill": "gstack-workflows:learn"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/make-pdf/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/make-pdf/SKILL.md",
+      "skill": "gstack-workflows:make-pdf"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/office-hours/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/office-hours/SKILL.md",
+      "skill": "gstack-workflows:office-hours"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/plan-ceo-review/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/plan-ceo-review/SKILL.md",
+      "skill": "gstack-workflows:plan-ceo-review"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/plan-design-review/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/plan-design-review/SKILL.md",
+      "skill": "gstack-workflows:plan-design-review"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/plan-devex-review/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/plan-devex-review/SKILL.md",
+      "skill": "gstack-workflows:plan-devex-review"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/plan-eng-review/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/plan-eng-review/SKILL.md",
+      "skill": "gstack-workflows:plan-eng-review"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/plan-tune/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/plan-tune/SKILL.md",
+      "skill": "gstack-workflows:plan-tune"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/qa/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/qa/SKILL.md",
+      "skill": "gstack-workflows:qa"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/qa-only/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/qa-only/SKILL.md",
+      "skill": "gstack-workflows:qa-only"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/retro/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/retro/SKILL.md",
+      "skill": "gstack-workflows:retro"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/review/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/review/SKILL.md",
+      "skill": "gstack-workflows:review"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/scrape/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/scrape/SKILL.md",
+      "skill": "gstack-workflows:scrape"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/setup-deploy/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/setup-deploy/SKILL.md",
+      "skill": "gstack-workflows:setup-deploy"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/skillify/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/skillify/SKILL.md",
+      "skill": "gstack-workflows:skillify"
+    },
+    {
+      "resource": "skill://plugins_6a8936fa5798819182ef2a60f1c08a71/spec/SKILL.md",
+      "local": "gpt/plugins/gstack-workflows/spec/SKILL.md",
+      "skill": "gstack-workflows:spec"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/brainstorming/SKILL.md",
+      "local": "gpt/plugins/superpowers/brainstorming/SKILL.md",
+      "skill": "superpowers:brainstorming"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/diagnosing-superpowers/SKILL.md",
+      "local": "gpt/plugins/superpowers/diagnosing-superpowers/SKILL.md",
+      "skill": "superpowers:diagnosing-superpowers"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/dispatching-parallel-agents/SKILL.md",
+      "local": "gpt/plugins/superpowers/dispatching-parallel-agents/SKILL.md",
+      "skill": "superpowers:dispatching-parallel-agents"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/executing-plans/SKILL.md",
+      "local": "gpt/plugins/superpowers/executing-plans/SKILL.md",
+      "skill": "superpowers:executing-plans"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/finishing-a-development-branch/SKILL.md",
+      "local": "gpt/plugins/superpowers/finishing-a-development-branch/SKILL.md",
+      "skill": "superpowers:finishing-a-development-branch"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/receiving-code-review/SKILL.md",
+      "local": "gpt/plugins/superpowers/receiving-code-review/SKILL.md",
+      "skill": "superpowers:receiving-code-review"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/requesting-code-review/SKILL.md",
+      "local": "gpt/plugins/superpowers/requesting-code-review/SKILL.md",
+      "skill": "superpowers:requesting-code-review"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/subagent-driven-development/SKILL.md",
+      "local": "gpt/plugins/superpowers/subagent-driven-development/SKILL.md",
+      "skill": "superpowers:subagent-driven-development"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/systematic-debugging/SKILL.md",
+      "local": "gpt/plugins/superpowers/systematic-debugging/SKILL.md",
+      "skill": "superpowers:systematic-debugging"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/test-driven-development/SKILL.md",
+      "local": "gpt/plugins/superpowers/test-driven-development/SKILL.md",
+      "skill": "superpowers:test-driven-development"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/using-git-worktrees/SKILL.md",
+      "local": "gpt/plugins/superpowers/using-git-worktrees/SKILL.md",
+      "skill": "superpowers:using-git-worktrees"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/using-superpowers/SKILL.md",
+      "local": "gpt/plugins/superpowers/using-superpowers/SKILL.md",
+      "skill": "superpowers:using-superpowers"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/verification-before-completion/SKILL.md",
+      "local": "gpt/plugins/superpowers/verification-before-completion/SKILL.md",
+      "skill": "superpowers:verification-before-completion"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/writing-plans/SKILL.md",
+      "local": "gpt/plugins/superpowers/writing-plans/SKILL.md",
+      "skill": "superpowers:writing-plans"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/writing-skills/SKILL.md",
+      "local": "gpt/plugins/superpowers/writing-skills/SKILL.md",
+      "skill": "superpowers:writing-skills"
+    },
+    {
+      "resource": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/audit/references/design-audit-framework.md",
+      "depth": 1,
+      "local": "gpt/plugins/product-design/audit/references/design-audit-framework.md",
+      "skill": "product-design:audit"
+    },
+    {
+      "resource": "skill://plugin_connector_1p_c5b7d5df5d7081918f2c4be5a633ed5d/cloud-environment-runtime/references/repositories.md",
+      "depth": 1,
+      "local": "gpt/plugins/cloud-environment/cloud-environment-runtime/references/repositories.md",
+      "skill": "cloud-environment:cloud-environment-runtime"
+    },
+    {
+      "resource": "skill://plugin_connector_1p_c5b7d5df5d7081918f2c4be5a633ed5d/cloud-environment-runtime/references/previews.md",
+      "depth": 1,
+      "local": "gpt/plugins/cloud-environment/cloud-environment-runtime/references/previews.md",
+      "skill": "cloud-environment:cloud-environment-runtime"
+    },
+    {
+      "resource": "skill://plugin_connector_1p_c5b7d5df5d7081918f2c4be5a633ed5d/cloud-environment-runtime/references/packages.md",
+      "depth": 1,
+      "local": "gpt/plugins/cloud-environment/cloud-environment-runtime/references/packages.md",
+      "skill": "cloud-environment:cloud-environment-runtime"
+    },
+    {
+      "resource": "skill://plugin_connector_1p_c5b7d5df5d7081918f2c4be5a633ed5d/cloud-environment-runtime/references/docker.md",
+      "depth": 1,
+      "local": "gpt/plugins/cloud-environment/cloud-environment-runtime/references/docker.md",
+      "skill": "cloud-environment:cloud-environment-runtime"
+    },
+    {
+      "resource": "skill://plugin_connector_1p_c5b7d5df5d7081918f2c4be5a633ed5d/cloud-environment-runtime/references/networking.md",
+      "depth": 1,
+      "local": "gpt/plugins/cloud-environment/cloud-environment-runtime/references/networking.md",
+      "skill": "cloud-environment:cloud-environment-runtime"
+    },
+    {
+      "resource": "skill://plugin_connector_1p_c5b7d5df5d7081918f2c4be5a633ed5d/cloud-environment-runtime/references/vpn.md",
+      "depth": 1,
+      "local": "gpt/plugins/cloud-environment/cloud-environment-runtime/references/vpn.md",
+      "skill": "cloud-environment:cloud-environment-runtime"
+    },
+    {
+      "resource": "skill://plugin_connector_1p_c5b7d5df5d7081918f2c4be5a633ed5d/cloud-environment-runtime/references/environment-changes.md",
+      "depth": 1,
+      "local": "gpt/plugins/cloud-environment/cloud-environment-runtime/references/environment-changes.md",
+      "skill": "cloud-environment:cloud-environment-runtime"
+    },
+    {
+      "resource": "skill://plugin_connector_1p_c5b7d5df5d7081918f2c4be5a633ed5d/cloud-environment-runtime/references/diagnostics.md",
+      "depth": 1,
+      "local": "gpt/plugins/cloud-environment/cloud-environment-runtime/references/diagnostics.md",
+      "skill": "cloud-environment:cloud-environment-runtime"
+    },
+    {
+      "resource": "skill://plugin_connector_1p_ed5feb9070a08191b08c81c47947bc16/setup/references/onboarding.md",
+      "depth": 1,
+      "local": "gpt/plugins/cloud-environment-onboarding/setup/references/onboarding.md",
+      "skill": "cloud-environment-onboarding:setup"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/subagent-driven-development/references/branch-guard.md",
+      "depth": 1,
+      "local": "gpt/plugins/superpowers/subagent-driven-development/references/branch-guard.md",
+      "skill": "superpowers:subagent-driven-development"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/subagent-driven-development/references/resuming.md",
+      "depth": 1,
+      "local": "gpt/plugins/superpowers/subagent-driven-development/references/resuming.md",
+      "skill": "superpowers:subagent-driven-development"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/subagent-driven-development/references/preflight.md",
+      "depth": 1,
+      "local": "gpt/plugins/superpowers/subagent-driven-development/references/preflight.md",
+      "skill": "superpowers:subagent-driven-development"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/subagent-driven-development/references/batching.md",
+      "depth": 1,
+      "local": "gpt/plugins/superpowers/subagent-driven-development/references/batching.md",
+      "skill": "superpowers:subagent-driven-development"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/subagent-driven-development/implementer-prompt.md",
+      "depth": 1,
+      "local": "gpt/plugins/superpowers/subagent-driven-development/implementer-prompt.md",
+      "skill": "superpowers:subagent-driven-development"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/subagent-driven-development/references/handling-reports.md",
+      "depth": 1,
+      "local": "gpt/plugins/superpowers/subagent-driven-development/references/handling-reports.md",
+      "skill": "superpowers:subagent-driven-development"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/subagent-driven-development/references/cannot-verify.md",
+      "depth": 1,
+      "local": "gpt/plugins/superpowers/subagent-driven-development/references/cannot-verify.md",
+      "skill": "superpowers:subagent-driven-development"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/subagent-driven-development/task-reviewer-prompt.md",
+      "depth": 1,
+      "local": "gpt/plugins/superpowers/subagent-driven-development/task-reviewer-prompt.md",
+      "skill": "superpowers:subagent-driven-development"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/subagent-driven-development/references/fix-loop.md",
+      "depth": 1,
+      "local": "gpt/plugins/superpowers/subagent-driven-development/references/fix-loop.md",
+      "skill": "superpowers:subagent-driven-development"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/subagent-driven-development/references/final-review.md",
+      "depth": 1,
+      "local": "gpt/plugins/superpowers/subagent-driven-development/references/final-review.md",
+      "skill": "superpowers:subagent-driven-development"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/test-driven-development/writing-good-tests.md",
+      "depth": 1,
+      "local": "gpt/plugins/superpowers/test-driven-development/writing-good-tests.md",
+      "skill": "superpowers:test-driven-development"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/writing-skills/references/discovery.md",
+      "depth": 1,
+      "local": "gpt/plugins/superpowers/writing-skills/references/discovery.md",
+      "skill": "superpowers:writing-skills"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/writing-skills/references/flowcharts.md",
+      "depth": 1,
+      "local": "gpt/plugins/superpowers/writing-skills/references/flowcharts.md",
+      "skill": "superpowers:writing-skills"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/writing-skills/references/bulletproofing.md",
+      "depth": 1,
+      "local": "gpt/plugins/superpowers/writing-skills/references/bulletproofing.md",
+      "skill": "superpowers:writing-skills"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/writing-skills/references/testing-skills-with-subagents.md",
+      "depth": 1,
+      "local": "gpt/plugins/superpowers/writing-skills/references/testing-skills-with-subagents.md",
+      "skill": "superpowers:writing-skills"
+    },
+    {
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/subagent-driven-development/re-review-prompt.md",
+      "depth": 2,
+      "local": "gpt/plugins/superpowers/subagent-driven-development/re-review-prompt.md",
+      "skill": "superpowers:subagent-driven-development"
+    }
+  ],
+  "unavailableReferences": [
+    {
+      "skill": {
+        "authority": {
+          "kind": "cloud"
+        },
+        "package": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/audit",
+        "name": "product-design:audit",
+        "description": "Audit or critique a product flow, journey, workflow, funnel, onboarding path, checkout path, settings path, screen, or multi-step product experience by capturing screenshots first, then reporting UX, design, and accessibility findings from that evidence. Default to an inline report; use a canvas for a visual walkthrough when requested or clearly implied by the ongoing task. Use when the user asks to audit, review, critique, inspect, assess, analyze, evaluate, or give feedback on a product experience.",
+        "main_resource": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/audit/SKILL.md"
+      },
+      "resource": "skill://references/critical-overrides.md",
+      "depth": 1,
+      "error": "failed to read skill resource"
+    },
+    {
+      "skill": {
+        "authority": {
+          "kind": "cloud"
+        },
+        "package": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/audit",
+        "name": "product-design:audit",
+        "description": "Audit or critique a product flow, journey, workflow, funnel, onboarding path, checkout path, settings path, screen, or multi-step product experience by capturing screenshots first, then reporting UX, design, and accessibility findings from that evidence. Default to an inline report; use a canvas for a visual walkthrough when requested or clearly implied by the ongoing task. Use when the user asks to audit, review, critique, inspect, assess, analyze, evaluate, or give feedback on a product experience.",
+        "main_resource": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/audit/SKILL.md"
+      },
+      "resource": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/user-context/SKILL.md",
+      "depth": 1,
+      "error": "failed to read skill resource"
+    },
+    {
+      "skill": {
+        "authority": {
+          "kind": "cloud"
+        },
+        "package": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/image-to-code",
+        "name": "product-design:image-to-code",
+        "description": "Implement a selected image, screenshot, mockup, or Image Gen reference as a faithful, responsive frontend.",
+        "main_resource": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/image-to-code/SKILL.md"
+      },
+      "resource": "skill://references/local-prototype-preflight.md",
+      "depth": 1,
+      "error": "failed to read skill resource"
+    },
+    {
+      "skill": {
+        "authority": {
+          "kind": "cloud"
+        },
+        "package": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/image-to-code",
+        "name": "product-design:image-to-code",
+        "description": "Implement a selected image, screenshot, mockup, or Image Gen reference as a faithful, responsive frontend.",
+        "main_resource": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/image-to-code/SKILL.md"
+      },
+      "resource": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/design-qa/SKILL.md",
+      "depth": 1,
+      "error": "failed to read skill resource"
+    },
+    {
+      "skill": {
+        "authority": {
+          "kind": "cloud"
+        },
+        "package": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/index",
+        "name": "product-design:index",
+        "description": "Use when Product Design is explicitly invoked, or when the user's main goal is to explore a design, research UX, audit or critique a flow, faithfully clone a visual source, check a built design, or share a prototype. Do not use Product Design for ordinary implementation unless the user explicitly asks for it.",
+        "main_resource": "skill://Plugin_fa77aec24fc08191bc6e57f377126d76/index/SKILL.md"
+      },
+      "resource": "skill://references/communication-protocol.md",
+      "depth": 1,
+      "error": "failed to read skill resource"
+    },
+    {
+      "skill": {
+        "authority": {
+          "kind": "cloud"
+        },
+        "package": "skill://plugin_connector_1p_c5b7d5df5d7081918f2c4be5a633ed5d/cloud-desktop",
+        "name": "cloud-environment:cloud-desktop",
+        "description": "Open an app in shared Chrome, test a user flow, inspect a Linux window, capture the screen, or hand control to the user. Diagnose missing Cloud desktop tools and Browser Use errors.",
+        "main_resource": "skill://plugin_connector_1p_c5b7d5df5d7081918f2c4be5a633ed5d/cloud-desktop/SKILL.md"
+      },
+      "resource": "skill://plugin_connector_1p_c5b7d5df5d7081918f2c4be5a633ed5d/runtime/references/environment-changes.md",
+      "depth": 1,
+      "error": "failed to read skill resource"
+    },
+    {
+      "skill": {
+        "authority": {
+          "kind": "cloud"
+        },
+        "package": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/executing-plans",
+        "name": "superpowers:executing-plans",
+        "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
+        "main_resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/executing-plans/SKILL.md"
+      },
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/requesting-code-review/code-reviewer.md",
+      "depth": 1,
+      "error": "failed to read skill resource"
+    },
+    {
+      "skill": {
+        "authority": {
+          "kind": "cloud"
+        },
+        "package": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/writing-skills",
+        "name": "superpowers:writing-skills",
+        "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+        "main_resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/writing-skills/SKILL.md"
+      },
+      "resource": "skill://plugins~Plugin_60aea7460bd4819199fd97a9553a5e12/using-superpowers/references/gemini-tools.md",
+      "depth": 1,
+      "error": "failed to read skill resource"
+    }
+  ]
+}
