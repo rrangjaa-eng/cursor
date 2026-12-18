@@ -18,8 +18,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4911,
-      "sha256": "7fc9f3259abb7bcad05fddbdfadbcaa5a99c421dc9e985da8046c3c9327a632a"
+      "bytes": 5603,
+      "sha256": "5fbef71dc3364cccf5e0601c7d3c698c09bca6f91b103fa5b49e0ad981c75177"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -28,13 +28,13 @@
     },
     {
       "path": "VALIDATION.md",
-      "bytes": 2887,
-      "sha256": "7c042365097e46221f35d725b75834d4be3f1e994c05da2b6b3e56bbc78de257"
+      "bytes": 3938,
+      "sha256": "782a4f16d8fda33ca51a1622f27fcc162d38240893702a5952cf83f721fc5957"
     },
     {
       "path": "environment-config.json",
-      "bytes": 3669,
-      "sha256": "976f7e08a7de153246e40c1d452bdc3b364dae2461c9ba35ad408be30c9153f1"
+      "bytes": 3546,
+      "sha256": "7a015094684df13a2fbc601c86fb547a8fc3094bf6ca3bbd10538a92a1abc97a"
     },
     {
       "path": "original-repository-inventory.json",
@@ -497,6 +497,11 @@
       "sha256": "72957c355202062a675f1f5bd868e590f05f19eea727f2cf45f481a6482007c5"
     },
     {
+      "path": "runtime/BASE-ENVIRONMENT.md",
+      "bytes": 2348,
+      "sha256": "ac8686a8b63fa5367904920838586f7773f8f4e1692bd3de6ba648436f7bd8de"
+    },
+    {
       "path": "runtime/active-instructions.md",
       "bytes": 3595,
       "sha256": "f0512ad5c3e77f0319659cbe66cd362f33e0bad0c83fd1846ce636408ebb9f71"
@@ -508,13 +513,13 @@
     },
     {
       "path": "runtime/codex-bridge.md",
-      "bytes": 5914,
-      "sha256": "2de8e270ec53b93bc0d9b1bdb06b5b24691fb48b460160719d01b420630f1a69"
+      "bytes": 6413,
+      "sha256": "668b896dc4c3c5645db8850a27413e423754217a8277dec77bda9f989b4fb43b"
     },
     {
       "path": "runtime/connect.py",
-      "bytes": 4366,
-      "sha256": "385495b06c884e47d0f981cffc47c0fc109ecc10f8e441e5663d248fb2fa06a5"
+      "bytes": 4332,
+      "sha256": "89be26fcfe295ded02124acda2563ea521ea5a2dad8ff40bf3fa5084c8abb068"
     },
     {
       "path": "runtime/cursor-skills-manifest.json",
@@ -2688,8 +2693,8 @@
     },
     {
       "path": "runtime/install.sh",
-      "bytes": 2387,
-      "sha256": "d5e12c16306e689da55ae026d9ec87dee8b6e45ad5f21a2188c1b1619e56c077"
+      "bytes": 2345,
+      "sha256": "952d788b6aa55668043cbe2b1f2b12022873d0cb697d3269982372a2034c361d"
     },
     {
       "path": "runtime/instructions-index.md",
@@ -2700,6 +2705,21 @@
       "path": "runtime/plant8-CLAUDE.md",
       "bytes": 3342,
       "sha256": "909127aa7cf2260739340409792321164c3bbdee5b01f8782b24218c4c3cc4a2"
+    },
+    {
+      "path": "runtime/projects/report-261128/README.md",
+      "bytes": 943,
+      "sha256": "13c1bce3056e03b2c621820b50ae3a882a9c7c172be0395d8bafece000d3c313"
+    },
+    {
+      "path": "runtime/projects/report-261128/start-dev.mjs",
+      "bytes": 414,
+      "sha256": "39a672f4dfaa0c8f39f2f08453e463c33185dc031206721c6bd71f284334893b"
+    },
+    {
+      "path": "runtime/repositories.py",
+      "bytes": 1553,
+      "sha256": "42b6135823da5332d78f26d417d9f1430218959ad892f12386eedeff4b028651"
     },
     {
       "path": "runtime/skills/THIRD_PARTY.md",
@@ -4007,14 +4027,9 @@
       "sha256": "78afcf554f71644cf6c2c5201fba6fded1c77c4a8e362376cf4826720374ae65"
     },
     {
-      "path": "runtime/start-dev.mjs",
-      "bytes": 414,
-      "sha256": "39a672f4dfaa0c8f39f2f08453e463c33185dc031206721c6bd71f284334893b"
-    },
-    {
       "path": "runtime/system-chromium.mjs",
-      "bytes": 466,
-      "sha256": "4788caf42da049447de3b5f82bf9a8176d67aeaa27a38300b1c8076d49dad7d0"
+      "bytes": 502,
+      "sha256": "c07e1e75fd2ee4a7202878d8517f057b378c1a145e168d0cff86d20c70322d75"
     },
     {
       "path": "runtime/vendor/gsd-1.42.3/package/LICENSE",
@@ -11088,8 +11103,8 @@
     },
     {
       "path": "runtime/verify.py",
-      "bytes": 2303,
-      "sha256": "a6331e56b5f4cf240cc744212d0b3efbef80755fdf38b52d7791c2554f469bee"
+      "bytes": 2318,
+      "sha256": "9d20e9a5c2760c8a9f9ece26e5ab11127ed91c0e97fe6df84b6614e24ba95a67"
     }
   ]
 }

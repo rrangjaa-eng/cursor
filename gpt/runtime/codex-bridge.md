@@ -42,3 +42,7 @@ Impeccable: `/workspace/ai-config/skills/impeccable/scripts/impeccable` 사용. 
 
 설치 검증: `python3 /workspace/ai-config/verify.py`.
 프로젝트 스킬 링크: `<체크아웃>/.agents/skills/`. 새 세션 자동 탐지는 새 작업에서 확인해야 하며, 현재 세션에서는 위의 절대 경로를 읽어 바로 사용할 수 있다.
+
+## 여러 저장소의 기본 환경
+
+공통 설치는 특정 프로젝트의 npm install·빌드·서버 실행을 하지 않는다. `python3 /workspace/ai-config/connect.py`로 현재 프로젝트를 자동 탐지해 연결하고, 새 저장소의 의존성과 검증은 해당 저장소의 지침·manifest·lockfile·CI에 맞춰 작업할 때 준비한다. 상세 절차는 BASE-ENVIRONMENT.md를 읽는다. 예전 보고 앱 절차는 projects/report-261128/README.md의 선택적 예제다.

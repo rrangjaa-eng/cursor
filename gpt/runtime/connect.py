@@ -2,33 +2,39 @@
 from pathlib import Path
 import subprocess, shutil, json, hashlib
 base=Path('/workspace/ai-config')
-source=Path('/workspace/cursor')
-subprocess.run(['git','diff','--exit-code','--quiet','ad5bbb15e296e1c9b3549269fe677c713c3a2809','--','skills','plant8-env/CLAUDE.md'],cwd=source,check=True)
-skills=base/'skills'; skills.mkdir(exist_ok=True)
-for src in (source/'skills').iterdir():
-    dst=skills/src.name
-    if src.is_dir():
-        if not dst.exists(): shutil.copytree(src,dst)
-    elif not dst.exists(): shutil.copy2(src,dst)
+from repositories import discover, repository_root, skill_link_root
+import argparse
+parser=argparse.ArgumentParser(description='Connect common AI skills to project checkouts; never install app dependencies')
+parser.add_argument('--repo', action='append', help='Specific checkout root below /workspace; default: discover all projects')
+args=parser.parse_args()
+repos=[repository_root(p) for p in args.repo] if args.repo else discover()
+skills=base/'skills'
 original=base/'plant8-CLAUDE.md'
-if not original.exists(): shutil.copy2(source/'plant8-env/CLAUDE.md',original)
+assert original.is_file() and skills.is_dir(), 'Restore the common AI archive first'
 for src in (base/'gsd/skills').iterdir():
     if not src.is_dir(): continue
     dst=skills/src.name
     if not dst.exists() and not dst.is_symlink(): dst.symlink_to(src,target_is_directory=True)
-    assert dst.resolve()==src.resolve(), f'Conflicting skill: {dst}'
-for repo in [Path('/workspace/261128_report'),source]:
-    linkroot=repo/'.agents/skills'; linkroot.mkdir(parents=True,exist_ok=True)
+    assert dst.resolve()==src.resolve(), f'Conflicting shared skill: {dst}'
+for repo in repos:
+    linkroot=skill_link_root(repo)
+    if linkroot is None:
+        print('Preserved existing linked/non-directory project configuration:',repo)
+        continue
+    linkroot.mkdir(parents=True,exist_ok=True)
+    generated=[]
     for src in skills.iterdir():
         if not src.is_dir() or not (src/'SKILL.md').exists(): continue
         dst=linkroot/src.name
         if not dst.exists() and not dst.is_symlink(): dst.symlink_to(src,target_is_directory=True)
-        assert dst.resolve()==src.resolve(), f'Preserved conflicting skill: {dst}'
+        if dst.resolve()!=src.resolve(): print('Preserved project-specific skill:',dst)
+        elif dst.is_symlink(): generated.append('/.agents/skills/'+src.name)
     # Local setup artifacts only; keep them out of commits without changing .gitignore.
     exclude=Path(subprocess.check_output(['git','rev-parse','--git-path','info/exclude'],cwd=repo,text=True).strip())
     if not exclude.is_absolute(): exclude=repo/exclude
     text=exclude.read_text() if exclude.exists() else ''
-    if '/.agents/' not in text.splitlines(): exclude.write_text(text+'\n/.agents/\n')
+    additions=[p for p in generated if p not in text.splitlines()]
+    if additions: exclude.write_text(text+'\n'+'\n'.join(additions)+'\n')
 root=Path('/workspace/AGENTS.md')
 legacy_body='''# 이 클라우드 환경의 AI 작업 지침
 
@@ -55,8 +61,4 @@ if not root.exists(): root.write_text(body)
 else:
     assert root.read_text() in (body,legacy_body), 'Existing AGENTS.md preserved; merge explicitly before continuing'
     if root.read_text()!=body: root.write_text(body)
-manifest=[]
-for src in sorted((source/'skills').rglob('*')):
-    if src.is_file(): manifest.append({'path':str(src.relative_to(source/'skills')),'sha256':hashlib.sha256(src.read_bytes()).hexdigest()})
-(base/'cursor-skills-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
-print('Connected 8 cursor skills and',len(list((base/'gsd/skills').glob('*/SKILL.md'))),'GSD skills to both repositories')
+print('Connected common AI skills to',len(repos),'project checkouts:',', '.join(str(p) for p in repos))

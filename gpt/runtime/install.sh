@@ -38,6 +38,5 @@ p=Path('/workspace/ai-config/impeccable/bin/0.1.35/impeccable')
 assert hashlib.sha256(p.read_bytes()).hexdigest()=='a11f6e63263cb2f8e7500aea6c1f9a46194a7ed305c2c22054f166c019fb8334'
 p.chmod(0o755)
 PY
-cd /workspace/261128_report
-npm ci --no-audit --no-fund
+cd /workspace
 python3 /workspace/ai-config/verify.py
