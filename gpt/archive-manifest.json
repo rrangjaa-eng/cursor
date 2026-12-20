@@ -8,8 +8,8 @@
     },
     {
       "path": "AGENTS.template.md",
-      "bytes": 4437,
-      "sha256": "d9b82d8cfb55c2bcf510a91e05fd8ae36a0b67c7d9900abf4130f39581bef639"
+      "bytes": 6398,
+      "sha256": "afa4bc6e20f50434907f2606f52c32ddacac91dfee1c0b50fa4d20089f11923f"
     },
     {
       "path": "INITIAL-REVIEW.md",
@@ -18,8 +18,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5603,
-      "sha256": "5fbef71dc3364cccf5e0601c7d3c698c09bca6f91b103fa5b49e0ad981c75177"
+      "bytes": 6346,
+      "sha256": "c21b727451c8bfe5d15a6b16de84ae85c90ea1938934089158aa1a088bbedcb9"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -28,13 +28,13 @@
     },
     {
       "path": "VALIDATION.md",
-      "bytes": 3938,
-      "sha256": "782a4f16d8fda33ca51a1622f27fcc162d38240893702a5952cf83f721fc5957"
+      "bytes": 5235,
+      "sha256": "785b5c3a3c52a4f80f1901e5723779445bcb148ae3e0ecedee22b3f7aace87ab"
     },
     {
       "path": "environment-config.json",
-      "bytes": 3546,
-      "sha256": "7a015094684df13a2fbc601c86fb547a8fc3094bf6ca3bbd10538a92a1abc97a"
+      "bytes": 4295,
+      "sha256": "46774b10501d72b0466efc612b85fb5172d41978c400c4c715e364b884c5303a"
     },
     {
       "path": "original-repository-inventory.json",
@@ -493,8 +493,8 @@
     },
     {
       "path": "restore.sh",
-      "bytes": 1142,
-      "sha256": "72957c355202062a675f1f5bd868e590f05f19eea727f2cf45f481a6482007c5"
+      "bytes": 209,
+      "sha256": "d5b5fde5a44626f44376fac458048498a94dc354e2097760a9a98b0cfaed8e3a"
     },
     {
       "path": "runtime/BASE-ENVIRONMENT.md",
@@ -503,8 +503,8 @@
     },
     {
       "path": "runtime/active-instructions.md",
-      "bytes": 3595,
-      "sha256": "f0512ad5c3e77f0319659cbe66cd362f33e0bad0c83fd1846ce636408ebb9f71"
+      "bytes": 4556,
+      "sha256": "6dfcbbccfea4f6b8bec021497f33f6b81393642a5a8f2a384c4d066d30eff15f"
     },
     {
       "path": "runtime/bin/gsd-sdk",
@@ -513,18 +513,18 @@
     },
     {
       "path": "runtime/codex-bridge.md",
-      "bytes": 6413,
-      "sha256": "668b896dc4c3c5645db8850a27413e423754217a8277dec77bda9f989b4fb43b"
+      "bytes": 7348,
+      "sha256": "fd4beb995043a1c0db37161b35a23e8e78d3fe8e25d38acc9cbe56de2d352bc5"
     },
     {
       "path": "runtime/connect.py",
-      "bytes": 4332,
-      "sha256": "89be26fcfe295ded02124acda2563ea521ea5a2dad8ff40bf3fa5084c8abb068"
+      "bytes": 4569,
+      "sha256": "0cbc326bd3afbf0bc8ccffbeb557f88bc1dfb58c666c5ad67218e4bec2fe1d59"
     },
     {
       "path": "runtime/cursor-skills-manifest.json",
       "bytes": 38357,
-      "sha256": "b6e6056fcf76792b80637156c9b778d1c716a53e704fedbeffe52a9e69d67184"
+      "sha256": "5d4c589c8f26dc4c213d87a384349b0b8db90b9b9635074f68e6eb328990933d"
     },
     {
       "path": "runtime/env.sh",
@@ -2698,8 +2698,8 @@
     },
     {
       "path": "runtime/instructions-index.md",
-      "bytes": 25370,
-      "sha256": "b4f2ad2529c1962c01ab8112bb5e6bda37e8b3c1bb03e875de4781667edcabd0"
+      "bytes": 25733,
+      "sha256": "3893b3bbdcbb242a01f61d0583d4ec918566fe7a7ba0a2a3ace0ffca35f44a92"
     },
     {
       "path": "runtime/plant8-CLAUDE.md",
@@ -3143,8 +3143,8 @@
     },
     {
       "path": "runtime/skills/code-flow/SKILL.md",
-      "bytes": 7165,
-      "sha256": "e68068be80fa3eeaad40fe1fc4b5d241b84336256103dea78500a4a7ab37e70b"
+      "bytes": 7344,
+      "sha256": "927b752cdd3b6af602bfe6226bc7e39c533d2a32a973302e4886e7fdfd1771ea"
     },
     {
       "path": "runtime/skills/code-flow/principles.md",
@@ -3158,8 +3158,8 @@
     },
     {
       "path": "runtime/skills/design-flow/SKILL.md",
-      "bytes": 7177,
-      "sha256": "9b0e094568d8590772b51158278fb2df735bde64893770e02f1daf5b57f1c863"
+      "bytes": 9937,
+      "sha256": "0c88c27e367fb6c7082454cbc625f97ce18db7ff2c72e1e5278980031dab7c19"
     },
     {
       "path": "runtime/skills/design-flow/slop-check.md",
@@ -3538,8 +3538,8 @@
     },
     {
       "path": "runtime/skills/prompt-clarify/SKILL.md",
-      "bytes": 8241,
-      "sha256": "1761a652aac141944d2dfb11940c44b41c43b453bb3a45ac4462e488a4ee6d8a"
+      "bytes": 9278,
+      "sha256": "1b0368e6392ce76199d60817b53fbab840cb8b81ec3970b29e51602154f8778d"
     },
     {
       "path": "runtime/skills/prompt-clarify/defaults.md",
@@ -11103,8 +11103,23 @@
     },
     {
       "path": "runtime/verify.py",
-      "bytes": 2318,
-      "sha256": "9d20e9a5c2760c8a9f9ece26e5ab11127ed91c0e97fe6df84b6614e24ba95a67"
+      "bytes": 2428,
+      "sha256": "5242d8f5885492606fed00a0b6b61d6c17b208efc789b67b4c68d687d75a1c08"
+    },
+    {
+      "path": "PROPOSAL-FIRST-TESTS.md",
+      "bytes": 9605,
+      "sha256": "59faedec2a235bdd14af742aedf283f61cbab267d671d267fd93f451d6923e64"
+    },
+    {
+      "path": "restore.py",
+      "bytes": 1801,
+      "sha256": "0715de84020261609b394d26511b8825d644dffe23ba77d1853f83b0c186c657"
+    },
+    {
+      "path": "upgrade-proposal-first.json",
+      "bytes": 969,
+      "sha256": "2e7226c17fab01e76a22a8bb9bd8d0ffe4907bc640ada2415b2bbd6d16094f25"
     }
   ]
 }

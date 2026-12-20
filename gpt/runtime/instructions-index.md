@@ -9,10 +9,10 @@
 | `plant8-env/codex-cloud/README.md` | 별도 인증 도구 설명 · 플랫폼 인증 덮어쓰기 안 함 | `70a351db7c35ec9f9dcfafaee09f52a09763b764fe522e86b479b0f0f57e3524` |
 | `skills/THIRD_PARTY.md` | 구성·출처·라이선스 근거 | `e97ddfb2cf98776f7bc1ea0151338b6b8055c6f6f525a1bf8b18aa8d084f3531` |
 | `skills/canvas-design/SKILL.md` | 해당 스킬 사용 시 지시된 참조 절차에 적용 | `a1f288079624402f30682753c1d43920b6664785698d21d3e7aa197450a6448b` |
-| `skills/code-flow/SKILL.md` | 코드·설정 구현 작업 시 적용 | `e68068be80fa3eeaad40fe1fc4b5d241b84336256103dea78500a4a7ab37e70b` |
+| `skills/code-flow/SKILL.md` | 코드·설정 구현 작업 시 적용 · 적용본 SHA256: `927b752cdd3b6af602bfe6226bc7e39c533d2a32a973302e4886e7fdfd1771ea` (마지막 열은 원본 해시) | `e68068be80fa3eeaad40fe1fc4b5d241b84336256103dea78500a4a7ab37e70b` |
 | `skills/code-flow/principles.md` | 코드·설정 구현 작업 시 적용 | `cfdf13884463961676b561ea522c93c191fa4d19bbb66536fa72d327bca5644e` |
 | `skills/code-flow/report.md` | 코드·설정 구현 작업 시 적용 | `6f03df1bcf9d45225f31b2186f2659e44a3bb42ac3a2dee6787522e7e282ce17` |
-| `skills/design-flow/SKILL.md` | 디자인 작업 해당 분야 · 원래 규격과 조건 유지 | `9b0e094568d8590772b51158278fb2df735bde64893770e02f1daf5b57f1c863` |
+| `skills/design-flow/SKILL.md` | 디자인 작업 해당 분야 · 원래 규격과 조건 유지 · 적용본 SHA256: `0c88c27e367fb6c7082454cbc625f97ce18db7ff2c72e1e5278980031dab7c19` (마지막 열은 원본 해시) | `9b0e094568d8590772b51158278fb2df735bde64893770e02f1daf5b57f1c863` |
 | `skills/design-flow/slop-check.md` | 디자인 작업 해당 분야 · 원래 규격과 조건 유지 | `286c70ca8ce73416c98b914d996e2200ede0e286ad308a34c660b65e51652d62` |
 | `skills/design-flow/specs/document.md` | 디자인 작업 해당 분야 · 원래 규격과 조건 유지 | `0e26655ad46df6faf9e54bc7573e6762723b2fd97824147f687f5ceaa182f337` |
 | `skills/design-flow/specs/print.md` | 디자인 작업 해당 분야 · 원래 규격과 조건 유지 | `72f0ed9a13cdf2b67ee8344adb20fd60398759a0806ecd745b7be0872f3b8c0e` |
@@ -78,7 +78,7 @@
 | `skills/impeccable/scripts/data/font-index-failures.json` | 해당 스킬의 버전·무결성·검색 자료로 연결 | `835f19a0a3812f3652dd6979a2ce5597f654fd01f26e1b420b92d5f42b997ce4` |
 | `skills/impeccable/scripts/data/font-index.json` | 해당 스킬의 버전·무결성·검색 자료로 연결 | `47edbdfaf27073c47033d1ac7dfee881be49e2dcbda7671d1157300481dde6da` |
 | `skills/impeccable/scripts/engine-checksums.txt` | 해당 스킬의 버전·무결성·검색 자료로 연결 | `343d11ab21d990cb0948efb1d7cafc97c6438bc748a9bc95a917504a7baea4d1` |
-| `skills/prompt-clarify/SKILL.md` | 작성/질문 작업의 해당 분야 · defaults 공통값 반영 | `1761a652aac141944d2dfb11940c44b41c43b453bb3a45ac4462e488a4ee6d8a` |
+| `skills/prompt-clarify/SKILL.md` | 작성/질문 작업의 해당 분야 · defaults 공통값 반영 · 적용본 SHA256: `1b0368e6392ce76199d60817b53fbab840cb8b81ec3970b29e51602154f8778d` (마지막 열은 원본 해시) | `1761a652aac141944d2dfb11940c44b41c43b453bb3a45ac4462e488a4ee6d8a` |
 | `skills/prompt-clarify/defaults.md` | 작성/질문 작업의 해당 분야 · defaults 공통값 반영 | `8b499b80c4019601229d2a842ff83440d1e63e36c16ddd4b765e03495b46bbec` |
 | `skills/prompt-clarify/references/daily.md` | 작성/질문 작업의 해당 분야 · defaults 공통값 반영 | `c4dd8d6421c302ecacfa096109ab0cb3d5ceb01da8d5eb6884698c2554b75e45` |
 | `skills/prompt-clarify/references/document-forms.md` | 작성/질문 작업의 해당 분야 · defaults 공통값 반영 | `1049424c0f11b92ba86e16e56ed6a4bc8638556206d1ec8a347847e77b7b4ddb` |

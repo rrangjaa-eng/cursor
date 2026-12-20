@@ -47,7 +47,7 @@ GSD: `/workspace/ai-config/gsd/skills/gsd-*/SKILL.md`.
 
 각 Cloud 작업은 이미 격리되어 있다. 기존 체크아웃을 사용하고 사용자가 명시적으로 요청하지 않으면 worktree를 만들지 않는다.
 '''
-body='<!-- managed-by:cursor-gpt -->\n\n'+original.read_text()+'''\n\n# GPT/Codex 적용 연결
+previous_body='<!-- managed-by:cursor-gpt -->\n\n'+original.read_text()+'''\n\n# GPT/Codex 적용 연결
 
 위 지침을 이 환경의 공통 규칙으로 적용한다. 상위 지침과 사용자의 현재 요청이 우선하며 이미 받은 허가를 다시 묻지 않는다.
 시작 시 `/workspace/ai-config/codex-bridge.md`와 `/workspace/ai-config/active-instructions.md`를 읽는다.
@@ -57,8 +57,11 @@ body='<!-- managed-by:cursor-gpt -->\n\n'+original.read_text()+'''\n\n# GPT/Code
 프로젝트의 CLAUDE.md·docs/RULES.md를 함께 적용하며 기존 파일은 유지한다.
 셸 설정: `source /workspace/ai-config/env.sh`. 로컬 스킬: `/workspace/ai-config/skills/<이름>/SKILL.md`.
 '''
+body=(base/'AGENTS.template.md').read_text()
+assert 'workflow:proposal-first-v1' in body, 'Restore the approved common guidance first'
+if root.is_symlink(): raise SystemExit('Existing symlink AGENTS.md preserved')
 if not root.exists(): root.write_text(body)
 else:
-    assert root.read_text() in (body,legacy_body), 'Existing AGENTS.md preserved; merge explicitly before continuing'
+    assert root.read_text() in (body,previous_body,legacy_body), 'Existing AGENTS.md preserved; merge explicitly before continuing'
     if root.read_text()!=body: root.write_text(body)
 print('Connected common AI skills to',len(repos),'project checkouts:',', '.join(str(p) for p in repos))

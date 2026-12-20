@@ -31,9 +31,11 @@ assert subprocess.check_output(['node',str(base/'gsd/get-shit-done/bin/gsd-tools
 sdk=json.loads(subprocess.check_output([str(base/'bin/gsd-sdk'),'query','init.progress'],text=True))
 assert sdk['agents_installed'] and not sdk['missing_agents']
 root=Path('/workspace/AGENTS.md').read_text()
-assert (base/'plant8-CLAUDE.md').read_text() in root
+assert (base/'plant8-CLAUDE.md').is_file()
+assert root==(base/'AGENTS.template.md').read_text()
+assert 'workflow:proposal-first-v1' in root
 assert 'active-instructions.md' in root and 'instructions-index.md' in root
 index=(base/'instructions-index.md').read_text()
 assert index.count('| `') >= 81
-print(f'PASS: {len(manifest)} original files unchanged; 75 skills available; {len(repos)} project checkouts connected; 33 GSD role configs parse; GSD CLI and verified Impeccable engine work.')
-print('PASS: original common instructions embedded in AGENTS.md; all 81 original Markdown files covered by the active instruction index.')
+print(f'PASS: {len(manifest)} pinned skill files match approved checksums; 75 skills available; {len(repos)} project checkouts connected; 33 GSD role configs parse; GSD CLI and verified Impeccable engine work.')
+print('PASS: active common guidance matches the approved template; all 81 original Markdown sources covered by the active instruction index.')

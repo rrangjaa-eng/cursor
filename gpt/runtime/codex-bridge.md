@@ -1,6 +1,6 @@
 # 이 클라우드 환경의 AI 지침 연결
 
-사용자 요청에 따라 cursor/plant8의 공통 지침과 스킬을 이 환경에 연결했다. 원문은 `/workspace/ai-config/plant8-CLAUDE.md`, 스킬은 `/workspace/ai-config/skills/<이름>/SKILL.md`에 있다. 실제 작업 전에 프로젝트의 CLAUDE.md와 docs/RULES.md도 읽는다. 상위 시스템·개발자 지침 및 사용자의 명시적 요청이 우선하며, 이미 받은 권한을 다시 묻지 않는다.
+사용자 요청에 따라 cursor/plant8의 공통 지침 기반 개정본과 스킬을 이 환경에 연결한다. 보관용 plant8-CLAUDE.md보다 적용용 AGENTS.md의 개정 질문·시안 흐름을 우선한다. 원문은 `/workspace/ai-config/plant8-CLAUDE.md`, 스킬은 `/workspace/ai-config/skills/<이름>/SKILL.md`에 있다. 실제 작업 전에 프로젝트의 CLAUDE.md와 docs/RULES.md도 읽는다. 상위 시스템·개발자 지침 및 사용자의 명시적 요청이 우선하며, 이미 받은 권한을 다시 묻지 않는다.
 
 ## 공통 지침 적용
 
@@ -46,3 +46,5 @@ Impeccable: `/workspace/ai-config/skills/impeccable/scripts/impeccable` 사용. 
 ## 여러 저장소의 기본 환경
 
 공통 설치는 특정 프로젝트의 npm install·빌드·서버 실행을 하지 않는다. `python3 /workspace/ai-config/connect.py`로 현재 프로젝트를 자동 탐지해 연결하고, 새 저장소의 의존성과 검증은 해당 저장소의 지침·manifest·lockfile·CI에 맞춰 작업할 때 준비한다. 상세 절차는 BASE-ENVIRONMENT.md를 읽는다. 예전 보고 앱 절차는 projects/report-261128/README.md의 선택적 예제다.
+
+시각 제작에서 prompt-clarify → design-flow는 두 스킬을 실제로 읽는 내부 호출 순서이며 사용자에게 각각 질문을 보내는 순서가 아니다. 첫 실질 응답은 개선 프롬프트·매체별 시안·추천·필수 질문을 하나로 전달한다. 선택 답변은 일반 제작의 통합 승인이다. 분야별 확인 목록은 내부 점검 후보이며, 필수 질문의 판단과 개수는 개정된 prompt-clarify 규칙을 따른다. 명시적 바로 제작·작은 수정·프롬프트만 요청은 해당 예외 분기를 적용한다. 실제 사용 가능한 질문 도구와 시안 도구를 선택하고 지원되지 않는 경우 텍스트 대체임을 명시한다. 사용자 응답에서 별도 승인 요구를 이미 허가된 범위에 반복하지 않는다.
