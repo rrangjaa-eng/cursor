@@ -1,0 +1,12 @@
+{
+  "SessionStart": [
+    {
+      "hooks": [
+        {
+          "type": "command",
+          "command": "\"/workspace/.setup/tools/node-v22.24.0-linux-x64/bin/node\" \"/workspace/ai-config/gsd/hooks/gsd-check-update.js\""
+        }
+      ]
+    }
+  ]
+}
