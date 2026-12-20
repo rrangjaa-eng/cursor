@@ -1,14 +1,10 @@
 {
-  "from_commit": "c7fb6a35dffed4d2a5a3a61de850a2eb6b9b9b64",
+  "from_commit": "86fa011de4934c7ff7266110c13b71a54861bdc0",
   "runtime_previous_sha256": {
-    "verify.py": "9d20e9a5c2760c8a9f9ece26e5ab11127ed91c0e97fe6df84b6614e24ba95a67",
-    "codex-bridge.md": "668b896dc4c3c5645db8850a27413e423754217a8277dec77bda9f989b4fb43b",
-    "connect.py": "89be26fcfe295ded02124acda2563ea521ea5a2dad8ff40bf3fa5084c8abb068",
-    "cursor-skills-manifest.json": "b6e6056fcf76792b80637156c9b778d1c716a53e704fedbeffe52a9e69d67184",
-    "instructions-index.md": "b4f2ad2529c1962c01ab8112bb5e6bda37e8b3c1bb03e875de4781667edcabd0",
-    "active-instructions.md": "f0512ad5c3e77f0319659cbe66cd362f33e0bad0c83fd1846ce636408ebb9f71",
-    "skills/design-flow/SKILL.md": "9b0e094568d8590772b51158278fb2df735bde64893770e02f1daf5b57f1c863",
-    "skills/code-flow/SKILL.md": "e68068be80fa3eeaad40fe1fc4b5d241b84336256103dea78500a4a7ab37e70b",
-    "skills/prompt-clarify/SKILL.md": "1761a652aac141944d2dfb11940c44b41c43b453bb3a45ac4462e488a4ee6d8a"
+    "AGENTS.template.md": "afa4bc6e20f50434907f2606f52c32ddacac91dfee1c0b50fa4d20089f11923f",
+    "connect.py": "0cbc326bd3afbf0bc8ccffbeb557f88bc1dfb58c666c5ad67218e4bec2fe1d59",
+    "active-instructions.md": "6dfcbbccfea4f6b8bec021497f33f6b81393642a5a8f2a384c4d066d30eff15f",
+    "codex-bridge.md": "fd4beb995043a1c0db37161b35a23e8e78d3fe8e25d38acc9cbe56de2d352bc5",
+    "BASE-ENVIRONMENT.md": "ac8686a8b63fa5367904920838586f7773f8f4e1692bd3de6ba648436f7bd8de"
   }
 }

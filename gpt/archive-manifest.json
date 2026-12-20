@@ -8,8 +8,8 @@
     },
     {
       "path": "AGENTS.template.md",
-      "bytes": 6398,
-      "sha256": "afa4bc6e20f50434907f2606f52c32ddacac91dfee1c0b50fa4d20089f11923f"
+      "bytes": 7172,
+      "sha256": "7d8f3c05c5d659ad597d2f7344efb25b916aec23750dbb418d284d44633394e0"
     },
     {
       "path": "INITIAL-REVIEW.md",
@@ -17,9 +17,14 @@
       "sha256": "2bf11c9c6d25bf8ee382b264327204bf2f36aa22bd94633dd8ae3a30c8afdae4"
     },
     {
+      "path": "PROPOSAL-FIRST-TESTS.md",
+      "bytes": 9605,
+      "sha256": "59faedec2a235bdd14af742aedf283f61cbab267d671d267fd93f451d6923e64"
+    },
+    {
       "path": "README.md",
-      "bytes": 6346,
-      "sha256": "c21b727451c8bfe5d15a6b16de84ae85c90ea1938934089158aa1a088bbedcb9"
+      "bytes": 6638,
+      "sha256": "43d86215138123e28540e8377ef435af49318106cd301c6aecf567c405e3be70"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -33,8 +38,8 @@
     },
     {
       "path": "environment-config.json",
-      "bytes": 4295,
-      "sha256": "46774b10501d72b0466efc612b85fb5172d41978c400c4c715e364b884c5303a"
+      "bytes": 5011,
+      "sha256": "d6577ed82a95902e8ad9e96d163a94081e526bdcf7381fd48333c7ea4c53420a"
     },
     {
       "path": "original-repository-inventory.json",
@@ -492,19 +497,29 @@
       "sha256": "c2954a9eab3a3650123eb0894e4a4f468ff7419e0bca62036ccea0ced29daf16"
     },
     {
+      "path": "restore.py",
+      "bytes": 1801,
+      "sha256": "0715de84020261609b394d26511b8825d644dffe23ba77d1853f83b0c186c657"
+    },
+    {
       "path": "restore.sh",
       "bytes": 209,
       "sha256": "d5b5fde5a44626f44376fac458048498a94dc354e2097760a9a98b0cfaed8e3a"
     },
     {
       "path": "runtime/BASE-ENVIRONMENT.md",
-      "bytes": 2348,
-      "sha256": "ac8686a8b63fa5367904920838586f7773f8f4e1692bd3de6ba648436f7bd8de"
+      "bytes": 2683,
+      "sha256": "08dfc4e4a96f430c68175b6b9cf9a7b2409c9c0850d945201b696a45f29c8386"
+    },
+    {
+      "path": "runtime/STORAGE.md",
+      "bytes": 3072,
+      "sha256": "31ff27e826605281410283bfb83b138ae719060ce7fb33a07a08daa10c607065"
     },
     {
       "path": "runtime/active-instructions.md",
-      "bytes": 4556,
-      "sha256": "6dfcbbccfea4f6b8bec021497f33f6b81393642a5a8f2a384c4d066d30eff15f"
+      "bytes": 4888,
+      "sha256": "b65da3be96fd370ec301813c2079ff1c605dc4c4d84a88a28aa7135c1c2a8b82"
     },
     {
       "path": "runtime/bin/gsd-sdk",
@@ -513,13 +528,13 @@
     },
     {
       "path": "runtime/codex-bridge.md",
-      "bytes": 7348,
-      "sha256": "fd4beb995043a1c0db37161b35a23e8e78d3fe8e25d38acc9cbe56de2d352bc5"
+      "bytes": 7697,
+      "sha256": "f2859d02eb1fe0092704a66a6f8dc062006d5808349c31a76e2cbb026d52f47e"
     },
     {
       "path": "runtime/connect.py",
-      "bytes": 4569,
-      "sha256": "0cbc326bd3afbf0bc8ccffbeb557f88bc1dfb58c666c5ad67218e4bec2fe1d59"
+      "bytes": 4686,
+      "sha256": "5bcf9e870757fe77a54d27ffca17c44ae50b36fd6372ed1ff83a725db62044c0"
     },
     {
       "path": "runtime/cursor-skills-manifest.json",
@@ -11107,19 +11122,14 @@
       "sha256": "5242d8f5885492606fed00a0b6b61d6c17b208efc789b67b4c68d687d75a1c08"
     },
     {
-      "path": "PROPOSAL-FIRST-TESTS.md",
-      "bytes": 9605,
-      "sha256": "59faedec2a235bdd14af742aedf283f61cbab267d671d267fd93f451d6923e64"
-    },
-    {
-      "path": "restore.py",
-      "bytes": 1801,
-      "sha256": "0715de84020261609b394d26511b8825d644dffe23ba77d1853f83b0c186c657"
-    },
-    {
       "path": "upgrade-proposal-first.json",
-      "bytes": 969,
-      "sha256": "2e7226c17fab01e76a22a8bb9bd8d0ffe4907bc640ada2415b2bbd6d16094f25"
+      "bytes": 563,
+      "sha256": "09fe8a4a3bc1fa1b837d30da9ce2c687fb86d1c3b3c4d8fdbc1c12e251e46b9c"
+    },
+    {
+      "path": "verification/shared-session-review.md",
+      "bytes": 4254,
+      "sha256": "0d5e28ff524231eeea9f01e5d49f24be2d5fa5c865d768ab27dd05e3a0fde6cc"
     }
   ]
 }

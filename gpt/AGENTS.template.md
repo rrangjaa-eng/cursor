@@ -1,4 +1,4 @@
-<!-- managed-by:cursor-gpt; workflow:proposal-first-v1 -->
+<!-- managed-by:cursor-gpt; workflow:proposal-first-v1; storage:repo-first-v1 -->
 
 # plant8 환경 지침
 
@@ -61,3 +61,7 @@ prompt-clarify는 목적·요구·자료를 분석하고 개선 프롬프트와 
 원문의 Skill 도구는 이 환경의 skills.read 또는 SKILL.md 파일 읽기에 연결한다. 기존 체크아웃을 사용하고 명시적 요청 없는 worktree 생성은 하지 않는다.
 프로젝트의 CLAUDE.md·docs/RULES.md를 함께 적용하며 기존 파일은 유지한다.
 셸 설정: `source /workspace/ai-config/env.sh`. 로컬 스킬: `/workspace/ai-config/skills/<이름>/SKILL.md`.
+
+## 저장소 중심의 기록
+
+`/workspace/ai-config/STORAGE.md`를 적용한다. 공통 AI 지침·환경 설정·검증 기록은 cursor/gpt에, 프로젝트별 계획·결정·진행 상태·결과물은 해당 프로젝트 저장소에 저장한다. 중요한 맥락은 클라우드 작업 폴더나 별도 로컬 메모리에만 남기지 않는다. 관련 기록을 코드와 같은 작업 브랜치에 커밋하고 권한 범위에서 원격 저장까지 확인한다. 기존 기록 체계를 재사용하고 빈 문서를 일괄 생성하지 않는다. 개인 PC의 파일·경로에 의존하지 않는다. 캐시·중간 파일은 실행용이며 비밀값·개인정보·회사 원본은 공개 공통 저장소에 복사하지 않는다.

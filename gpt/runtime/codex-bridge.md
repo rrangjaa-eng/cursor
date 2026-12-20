@@ -1,5 +1,7 @@
 # 이 클라우드 환경의 AI 지침 연결
 
+지속적으로 사용할 메모리·설정·작업 기록은 STORAGE.md에 따라 연결된 저장소에 보관한다. 선택한 프로젝트의 기존 진행 기록을 시작 시 읽고, 종료 시 필요한 맥락과 결과를 관련 변경과 함께 저장한다. 공통 자료는 cursor/gpt, 프로젝트 자료는 해당 저장소에 둔다.
+
 사용자 요청에 따라 cursor/plant8의 공통 지침 기반 개정본과 스킬을 이 환경에 연결한다. 보관용 plant8-CLAUDE.md보다 적용용 AGENTS.md의 개정 질문·시안 흐름을 우선한다. 원문은 `/workspace/ai-config/plant8-CLAUDE.md`, 스킬은 `/workspace/ai-config/skills/<이름>/SKILL.md`에 있다. 실제 작업 전에 프로젝트의 CLAUDE.md와 docs/RULES.md도 읽는다. 상위 시스템·개발자 지침 및 사용자의 명시적 요청이 우선하며, 이미 받은 권한을 다시 묻지 않는다.
 
 ## 공통 지침 적용

@@ -1,5 +1,7 @@
 # GPT / Codex 클라우드 환경 보관본
 
+장기 메모리·작업 기록은 연결된 저장소를 기준으로 관리한다. 공통 정책은 runtime/STORAGE.md, 실제 공유 세션 검토는 verification/shared-session-review.md에 있다. 프로젝트별 맥락·결정·결과물은 해당 프로젝트 저장소에 남긴다.
+
 기존 plant8 자료는 유지하고, GPT/Codex에서 사용할 지침·설정·스킬과 재사용 절차를 이 폴더에 별도로 저장했다.
 
 ## 저장한 것
