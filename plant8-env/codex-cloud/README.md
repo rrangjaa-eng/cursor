@@ -4,7 +4,7 @@ plant8 환경의 모든 클라우드 세션이 Codex(ChatGPT 로그인) 하나�
 
 ## 왜 필요한가
 
-- Codex는 마지막 갱신 뒤 8일이 지나면 로그인을 새로 고친다. 이때 갱신용 토큰이 새것으로 바뀌고 옛것은 다시 못 쓴다.
+- Codex는 접속 토큰(10일)이 끝날 때가 되면 로그인을 새로 고친다. 마지막 갱신 날짜(`last_refresh`)는 보지 않는다(0.178~0.180에서 확인). 이때 갱신용 토큰이 새것으로 바뀌고 옛것은 다시 못 쓴다.
 - 예전에는 로그인 파일(auth.json) 사본을 환경 변수 `CODEX_AUTH_JSON_B64`에 넣어 두고 세션마다 복사했다. 첫 세션이 갱신하면 새 값은 그 세션 안에만 남고, 그 뒤 세션은 모두 「refresh token was already used」로 실패했다.
 - OpenAI 안내(https://developers.openai.com/codex/auth/ci-cd-auth)도 같은 방식이다: 실행 전에 최신 auth.json을 받고, 실행 뒤 바뀐 것을 저장소에 되쓴다.
 
@@ -13,7 +13,7 @@ plant8 환경의 모든 클라우드 세션이 Codex(ChatGPT 로그인) 하나�
 `codex` 명령 자체가 이 도구(`codex-cloud.py`)다. 진짜 Codex는 PATH 뒤쪽에 있는 것을 찾아 부른다.
 
 1. 실행 전: GCS 버킷에서 최신 auth.json을 받는다.
-2. 갱신한 지 6일이 넘었거나 접속 토큰이 2일 안에 끝나면, 잠금 파일(`auth.json.lock`)을 잡고 그 안에서 한 번만 갱신해 되쓴다. 갱신은 Codex에게 맡긴다(짧은 질문 한 번). 그래서 실행 중에는 Codex가 스스로 갱신할 일이 없다.
+2. 갱신한 지 6일이 넘었거나 접속 토큰이 2일 안에 끝나면, 잠금 파일(`auth.json.lock`)을 잡고 그 안에서 한 번만 갱신해 되쓴다. 갱신은 Codex에게 직접 요청한다(`codex app-server`의 `account/read`, `refreshToken: true`). 갱신에 실패해도 접속 토큰이 2시간 넘게 남아 있으면 까닭을 알리고 그 로그인을 계속 쓴다. `codex login`은 갱신을 거치지 않는다. 그래서 실행 중에는 Codex가 스스로 갱신할 일이 없다.
 3. 진짜 codex를 실행한다.
 4. 실행 뒤: auth.json이 바뀌었으면(새로 로그인했거나 Codex가 스스로 갱신) 잠금 안에서 되쓴다. 버킷에 더 새것이 있으면 덮어쓰지 않는다.
 
@@ -50,4 +50,4 @@ mkdir -p /root/.local/bin && curl -fsSL https://raw.githubusercontent.com/rrangj
 
 ## 시험
 
-`python3 -m unittest test_codex_cloud.py` — 네트워크 없이 가짜 버킷과 가짜 codex(8일 뒤 갱신, 갱신 토큰 한 번만 사용)로 확인한다. 여섯 세션이 동시에 시작해도 갱신이 한 번만 일어나고 실패가 없는지, 더 오래된 사본이 새것을 덮지 않는지, 멈춘 세션의 잠금이 치워지는지 등 10가지.
+`python3 -m unittest test_codex_cloud.py` — 네트워크 없이 가짜 버킷과 가짜 codex(접속 토큰이 끝나거나 직접 요청받을 때만 갱신, 갱신 토큰 한 번만 사용)로 확인한다. 여섯 세션이 동시에 시작해도 갱신이 한 번만 일어나고 실패가 없는지, 더 오래된 사본이 새것을 덮지 않는지, 멈춘 세션의 잠금이 치워지는지 등 13가지.

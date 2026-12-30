@@ -33,16 +33,35 @@ with open(server, "r+") as s:
                  "last_refresh": dt.datetime.now(dt.timezone.utc).isoformat()}
             json.dump(a, open(auth_p, "w")); s.seek(0); s.truncate(); json.dump(st, s); sys.exit(0)
         print("not logged in", file=sys.stderr); sys.exit(1)
-    age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(a["last_refresh"].replace("Z", "+00:00"))
-    if age > dt.timedelta(days=8):
+    server_mode = sys.argv[1:2] == ["app-server"]
+    if server_mode:
+        for line in sys.stdin:
+            m = json.loads(line)
+            if m.get("method") == "account/read":
+                break
+    down = bool(os.environ.get("FAKE_REFRESH_DOWN"))
+    asked = server_mode and m["params"].get("refreshToken") and not down
+    relogin = sys.argv[1:3] == ["login", "--device-auth"]
+    if relogin:
+        a["tokens"]["refresh_token"] = st["valid"]
+    # like codex 0.180: last_refresh is ignored, only the access token's end counts
+    import base64
+    p = a["tokens"]["access_token"].split(".")[1]
+    exp = json.loads(base64.urlsafe_b64decode(p + "=" * (-len(p) % 4)))["exp"]
+    due = exp < dt.datetime.now(dt.timezone.utc).timestamp()
+    if asked or relogin or (due and not down):
         if a["tokens"]["refresh_token"] != st["valid"]:
             st["failures"] += 1; s.seek(0); s.truncate(); json.dump(st, s)
             print("refresh token was already used", file=sys.stderr); sys.exit(1)
         st["n"] += 1; st["refreshes"] += 1; tok = f"rt{st['n']}"; st["valid"] = tok
         a["tokens"]["refresh_token"] = tok
+        a["tokens"]["access_token"] = os.environ["FAKE_ACCESS"]
         a["last_refresh"] = dt.datetime.now(dt.timezone.utc).isoformat()
         json.dump(a, open(auth_p, "w"))
     s.seek(0); s.truncate(); json.dump(st, s)
+    if server_mode:
+        print(json.dumps({"id": 2, "error": {"message": "auth server down"}} if not asked else {"id": 2, "result": {}}), flush=True)
+        sys.exit(0)
 sys.exit(int(os.environ.get("FAKE_RC", "0")))
 '''
 
@@ -197,6 +216,33 @@ class Tests(Base):
         s.save_back(before)
         live, _ = self.store.get()
         self.assertEqual(json.loads(live)["tokens"]["refresh_token"], "rt-newer")
+
+    def test_failed_refresh_keeps_using_a_login_that_still_works(self):
+        self.seed(age_days=7, access_days=3)
+        os.environ["FAKE_REFRESH_DOWN"] = "1"
+        try:
+            self.assertEqual(self.session().run(["exec", "hi"]), 0)
+        finally:
+            del os.environ["FAKE_REFRESH_DOWN"]
+        self.assertEqual(self.store.writes, 1)
+
+    def test_failed_refresh_of_an_ended_login_stops_with_the_reason(self):
+        self.seed(age_days=12, access_days=-1)
+        os.environ["FAKE_REFRESH_DOWN"] = "1"
+        try:
+            with self.assertRaisesRegex(SystemExit, "Log in again"):
+                self.session().run(["exec", "hi"])
+        finally:
+            del os.environ["FAKE_REFRESH_DOWN"]
+
+    def test_login_works_when_the_old_login_cannot_refresh(self):
+        self.seed(age_days=12, access_days=-1)
+        state = self.server_state()
+        state["valid"] = "someone-elses"
+        json.dump(state, open(self.server, "w"))
+        self.assertEqual(self.session().run(["login", "--device-auth"]), 0)
+        live, _ = self.store.get()
+        self.assertEqual(json.loads(live)["tokens"]["refresh_token"], self.server_state()["valid"])
 
     def test_parse_codex_time(self):
         t = cc.parse_time("2026-12-05T14:06:30.575383900Z")

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Run the real Codex CLI with a ChatGPT login shared by every cloud session.
 
-Why: Codex refreshes its ChatGPT login every 8 days and the old refresh token
-stops working at that moment. A fixed copy in an environment variable is
+Why: Codex refreshes its ChatGPT login when the access token (10 days) is about
+to end, and the old refresh token stops working at that moment. A fixed copy in an environment variable is
 therefore dead after the first session refreshes it. This wrapper keeps the
 one live auth.json in a GCS object instead:
 
@@ -27,13 +27,16 @@ import socket
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 
-REFRESH_AFTER = dt.timedelta(days=6)    # Codex itself refreshes after 8 days
+REFRESH_AFTER = dt.timedelta(days=6)    # well before the access token ends (10 days)
 ACCESS_MIN_LEFT = dt.timedelta(days=2)  # refresh if the access token ends sooner
+ACCESS_USABLE = dt.timedelta(hours=2)   # after a failed refresh, keep using a login this fresh
+REFRESH_TIMEOUT = 90                    # seconds, must stay below LOCK_STALE
 LOCK_STALE = dt.timedelta(minutes=10)
 LOCK_WAIT = dt.timedelta(minutes=12)
 PASS_THROUGH = {"--version", "-V", "--help", "-h", "help", "completion", "logout"}
@@ -218,6 +221,13 @@ def needs_refresh(data):
         return True
 
 
+def access_left(data):
+    try:
+        return jwt_exp(json.loads(data)["tokens"]["access_token"]) - now()
+    except Exception:
+        return dt.timedelta(0)
+
+
 def refresh_token_of(data):
     try:
         return json.loads(data)["tokens"]["refresh_token"]
@@ -267,27 +277,67 @@ class Session:
         except FileNotFoundError:
             return None
 
-    def force_refresh(self, data, gen):
-        """Under the lock: make codex refresh once and store the result."""
-        d = json.loads(data)
-        d["last_refresh"] = "2000-01-01T00:00:00Z"  # makes codex refresh at start
-        self.write_local(json.dumps(d, indent=2).encode())
-        log("refreshing the shared Codex login")
-        subprocess.run([self.codex, "exec", "--skip-git-repo-check", "-s", "read-only",
-                        "-c", "model_reasoning_effort=low", "Reply with OK only."],
-                       stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL,
-                       stderr=subprocess.DEVNULL, timeout=300, env=self.env())
-        new = self.read_local()
-        if not new or refresh_token_of(new) == refresh_token_of(data) or last_refresh(new).year < 2001:
-            self.write_local(data)
-            raise SystemExit("[codex-cloud] Codex could not refresh the shared login. "
-                             "Log in again: codex login --device-auth")
-        return new, self.store.put(new, gen)
+    def ask_refresh(self):
+        """Ask codex itself for a refresh (app-server account/read) and return
+        its error text, or "" when it answered without one."""
+        p = subprocess.Popen([self.codex, "app-server"], stdin=subprocess.PIPE,
+                             stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
+                             text=True, env=self.env())
+        timer = threading.Timer(REFRESH_TIMEOUT, p.kill)
+        timer.start()
+        try:
+            for m in ({"id": 1, "method": "initialize", "params": {
+                          "clientInfo": {"name": "codex-cloud", "version": "1"}}},
+                      {"method": "initialized"},
+                      {"id": 2, "method": "account/read", "params": {"refreshToken": True}}):
+                p.stdin.write(json.dumps(m) + "\n")
+                p.stdin.flush()
+            for line in p.stdout:
+                try:
+                    r = json.loads(line)
+                except ValueError:
+                    continue
+                if r.get("id") == 2:
+                    return str((r.get("error") or {}).get("message", ""))[:300]
+            return "codex app-server stopped without an answer"
+        except OSError as e:
+            return f"codex app-server: {e}"
+        finally:
+            timer.cancel()
+            # let it end by itself: killing it mid-refresh could lose a new token
+            try:
+                p.stdin.close()
+            except OSError:
+                pass
+            try:
+                p.wait(timeout=30)
+            except subprocess.TimeoutExpired:
+                log("codex app-server did not stop by itself; stopping it")
+                p.kill()
+                p.wait()
 
-    def prepare(self):
+    def force_refresh(self, data, gen):
+        """Under the lock: have codex refresh once and store the result."""
+        self.write_local(data)
+        log("refreshing the shared Codex login")
+        why = self.ask_refresh()
+        new = self.read_local()
+        if new and refresh_token_of(new) not in (None, refresh_token_of(data)):
+            return new, self.store.put(new, gen)
+        self.write_local(data)
+        why = why or "codex kept the old login"
+        left = access_left(data)
+        if left > ACCESS_USABLE:
+            log(f"refresh failed ({why}); the current login still works for "
+                f"{left.total_seconds() / 3600:.0f} more hours, using it")
+            return data, gen
+        raise SystemExit(f"[codex-cloud] refresh failed ({why}) and the shared login has run out. "
+                         "Log in again: codex login --device-auth")
+
+    def prepare(self, refresh=True):
         os.makedirs(self.home, mode=0o700, exist_ok=True)
         data, gen = self.store.get()
-        if data is not None and needs_refresh(data):
+        if refresh and data is not None and needs_refresh(data):
             with Lock(self.store):
                 data, gen = self.store.get()  # another session may have refreshed
                 if data is not None and needs_refresh(data):
@@ -318,7 +368,7 @@ class Session:
             log("stored the updated Codex login for other sessions")
 
     def run(self, args):
-        before, _ = self.prepare()
+        before, _ = self.prepare(refresh=args[:1] != ["login"])  # a new login must not need the old one
         try:
             rc = subprocess.call([self.codex] + args, env=self.env())
         finally:
