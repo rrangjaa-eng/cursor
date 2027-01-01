@@ -1,0 +1,10 @@
+{
+  "from_commit": "86fa011de4934c7ff7266110c13b71a54861bdc0",
+  "runtime_previous_sha256": {
+    "AGENTS.template.md": "afa4bc6e20f50434907f2606f52c32ddacac91dfee1c0b50fa4d20089f11923f",
+    "connect.py": "0cbc326bd3afbf0bc8ccffbeb557f88bc1dfb58c666c5ad67218e4bec2fe1d59",
+    "active-instructions.md": "6dfcbbccfea4f6b8bec021497f33f6b81393642a5a8f2a384c4d066d30eff15f",
+    "codex-bridge.md": "fd4beb995043a1c0db37161b35a23e8e78d3fe8e25d38acc9cbe56de2d352bc5",
+    "BASE-ENVIRONMENT.md": "ac8686a8b63fa5367904920838586f7773f8f4e1692bd3de6ba648436f7bd8de"
+  }
+}

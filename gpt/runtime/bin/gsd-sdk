@@ -1,0 +1,4 @@
+#!/bin/bash
+set -euo pipefail
+source /workspace/ai-config/env.sh
+exec node /workspace/ai-config/vendor/gsd-1.42.3/package/bin/gsd-sdk.js "$@"
